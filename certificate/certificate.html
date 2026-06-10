@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certificates</title>
+
+    <link rel="stylesheet" href="certificate.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- BACK HOME -->
+    <div class="back-floating">
+        <a href="../index.html">
+            <i class="fas fa-arrow-left"></i>
+        </a>
+    </div>
+
+    <section class="certificate-page">
+        <h1 class="title">
+            My Certificates
+        </h1>
+        <p class="about-sub">
+            Here are some certificates I have earned through learning,
+            training, workshops, and professional development activities.
+        </p>
+
+        <div class="certificate-container">
+            <!-- Certificate 1 -->
+            <div class="certificate-card">
+                <img src="../img/certtahfiz.jpeg" alt="Certificate">
+                <div class="certificate-info">
+                    <h3>Juara 3 Tahfidz Al-Qur'an</h3>
+                    <p>ZBI</p>
+
+                    <button
+                        class="certificate-btn"
+                        onclick="openCertificate('../img/certtahfiz.jpeg')">
+                        View Certificate
+                    </button>
+
+                </div>
+            </div>
+
+            <!-- Certificate 2 -->
+            <div class="certificate-card">
+                <img src="../img/CertWisudaTahfidz.jpeg" alt="Certificate">
+                <div class="certificate-info">
+                    <h3>Sertifikat Tahfidz Al-Qur'an</h3>
+                    <p>Dinas Pendidikan</p>
+
+                    <button
+                        class="certificate-btn"
+                        onclick="openCertificate('../img/CertWisudaTahfidz.jpeg')">
+                        View Certificate
+                    </button>
+
+                </div>
+            </div>
+
+            <!-- Certificate 3 -->
+            <div class="certificate-card">
+                <img src="../img/CertHitungCepat.jpeg" alt="Certificate">
+                <div class="certificate-info">
+                    <h3>Lomba Hitung Cepat</h3>
+                    <p>MATH COMPETITION VI</p>
+
+                    <button
+                        class="certificate-btn"
+                        onclick="openCertificate('../img/CertHitungCepat.jpeg')">
+                        View Certificate
+                    </button>
+
+                </div>
+            </div>
+
+            <!-- Certificate 4 -->
+            <div class="certificate-card">
+                <img src="../img/CertCerdasCermatFisika.jpeg" alt="Certificate">
+                <div class="certificate-info">
+                    <h3>Lomba Cerdas Cermat Fisika</h3>
+                    <p>HIMAFISA Universitas Samudra VI</p>
+
+                    <button
+                        class="certificate-btn"
+                        onclick="openCertificate('../img/CertCerdasCermatFisika.jpeg')">
+                        View Certificate
+                    </button>
+
+                </div>
+            </div>
+
+            <!-- Certificate 5 -->
+            <div class="certificate-card">
+                <img src="../img/CertSeminar.jpeg" alt="Certificate">
+                <div class="certificate-info">
+                    <h3>Sertifikat Seminar Nasional</h3>
+                    <p>Komunitas Peradilan Semu</p>
+
+                    <button
+                        class="certificate-btn"
+                        onclick="openCertificate('../img/CertSeminar.jpeg')">
+                        View Certificate
+                    </button>
+
+                </div>
+            </div>
+
+            <!-- Certificate 6 -->
+            <div class="certificate-card">
+                <img src="../img/CertSyarhil.jpeg" alt="Certificate">
+                <div class="certificate-info">
+                    <h3>Lomba Syarhil Qur'an</h3>
+                    <p>MUQ Yayasan Dayah Bustanul Ulum Langsa</p>
+
+                    <button
+                        class="certificate-btn"
+                        onclick="openCertificate('../img/CertSyarhil.jpeg')">
+                        View Certificate
+                    </button>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- MODAL -->
+    <div
+        id="certificateModal"
+        class="certificate-modal">
+
+        <span
+            class="close-modal"
+            onclick="closeCertificate()">
+            &times;
+        </span>
+
+        <img
+            id="certificateImg"
+            class="certificate-modal-content"
+            src=""
+            alt="Certificate">
+
+    </div>
+
+    <script src="certificate.js"></script>
+
+</body>
+
+</html>

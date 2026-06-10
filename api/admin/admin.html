@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Admin Dashboard</title>
+<style>
+body{
+    margin:0;
+    font-family:Arial;
+    background:#0f0f1a;
+    color:white;
+}
+
+.container{
+    padding:20px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+th,td{
+    padding:12px;
+    border-bottom:1px solid #333;
+}
+
+th{
+    color:#a855f7;
+}
+
+button{
+    background:red;
+    color:white;
+    border:none;
+    padding:6px 10px;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>📩 Messages Inbox</h1>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Message</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="data"></tbody>
+    </table>
+</div>
+
+<script>
+async function loadMessages(){
+    let res = await fetch("get_messages.php");
+    let data = await res.json();
+
+    let table = document.getElementById("data");
+    table.innerHTML = "";
+
+    data.forEach(msg=>{
+        table.innerHTML += `
+        <tr>
+            <td>${msg.id}</td>
+            <td>${msg.name}</td>
+            <td>${msg.email}</td>
+            <td>${msg.message}</td>
+            <td><button onclick="del(${msg.id})">Delete</button></td>
+        </tr>`;
+    });
+}
+
+async function del(id){
+    if(!confirm("Hapus pesan ini?")) return;
+
+    await fetch("delete.php?id="+id);
+    loadMessages();
+}
+
+loadMessages();
+</script>
+
+</body>
+</html>
